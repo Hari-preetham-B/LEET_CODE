@@ -183,3 +183,4 @@ number,title,difficulty,language
 649,Dota2 Senate,Medium,Python
 622,Design Circular Queue,Medium,Python
 2053,Kth Distinct String in an Array,Easy,Python
+3530,Maximum Profit from Valid Topological Order in DAG,Hard,Python
