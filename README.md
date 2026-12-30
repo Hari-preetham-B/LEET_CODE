@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=LeetCode%20Solutions&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=36&desc=183%20Problems%20Solved%20%7C%20Python%20%C2%B7%20Java%20%C2%B7%20C%20%C2%B7%20JavaScript&descAlignY=58&descSize=16"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=LeetCode%20Solutions&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=36&desc=184%20Problems%20Solved%20%7C%20Python%20%C2%B7%20Java%20%C2%B7%20C%20%C2%B7%20JavaScript&descAlignY=58&descSize=16"/>
 
 [![Profile](https://img.shields.io/badge/LeetCode-hari__preetham-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/hari_preetham/)
-[![Problems Solved](https://img.shields.io/badge/Solved-183-success?style=for-the-badge&logo=checkmarx&logoColor=white)](https://github.com/Hari-preetham-B/LEET_CODE)
+[![Problems Solved](https://img.shields.io/badge/Solved-184-success?style=for-the-badge&logo=checkmarx&logoColor=white)](https://github.com/Hari-preetham-B/LEET_CODE)
 [![Languages](https://img.shields.io/badge/Languages-4-blue?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Hari-preetham-B/LEET_CODE)
-[![Last Updated](https://img.shields.io/badge/Updated-28%20Dec%202026%2017%3A07%20UTC-informational?style=for-the-badge)](https://github.com/Hari-preetham-B/LEET_CODE)
+[![Last Updated](https://img.shields.io/badge/Updated-30%20Dec%202026%2015%3A59%20UTC-informational?style=for-the-badge)](https://github.com/Hari-preetham-B/LEET_CODE)
 
 </div>
 
@@ -17,10 +17,10 @@
 
 | Difficulty | Count | Badge |
 |---|---|---|
-| 🟢 Easy | 95 | ![Easy](https://img.shields.io/badge/Easy-95-00b8a3?style=flat-square) |
+| 🟢 Easy | 96 | ![Easy](https://img.shields.io/badge/Easy-96-00b8a3?style=flat-square) |
 | 🟡 Medium | 75 | ![Medium](https://img.shields.io/badge/Medium-75-ffc01e?style=flat-square) |
 | 🔴 Hard | 13 | ![Hard](https://img.shields.io/badge/Hard-13-ef4743?style=flat-square) |
-| **Total** | **183** | ![Total](https://img.shields.io/badge/Total-183-blueviolet?style=flat-square) |
+| **Total** | **184** | ![Total](https://img.shields.io/badge/Total-184-blueviolet?style=flat-square) |
 
 </div>
 
@@ -30,8 +30,8 @@
 
 <div align="center">
 
-[![Python](https://img.shields.io/badge/Python-82.0%25-3776AB?style=for-the-badge&logo=python&logoColor=white)](./Python)
-[![C](https://img.shields.io/badge/C-15.3%25-A8B9CC?style=for-the-badge&logo=c&logoColor=white)](./C)
+[![Python](https://img.shields.io/badge/Python-82.1%25-3776AB?style=for-the-badge&logo=python&logoColor=white)](./Python)
+[![C](https://img.shields.io/badge/C-15.2%25-A8B9CC?style=for-the-badge&logo=c&logoColor=white)](./C)
 [![Java](https://img.shields.io/badge/Java-2.2%25-007396?style=for-the-badge&logo=oracle&logoColor=white)](./Java)
 [![JavaScript](https://img.shields.io/badge/JavaScript-0.5%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](./JavaScript)
 
@@ -202,6 +202,7 @@
 | 1886 | Determine Whether Matrix Can Be Obtained By Rotation | 🟢 Easy | Python |
 | 1929 | Concatenation of Array | 🟢 Easy | Python |
 | 2011 | Final Value of Variable After Performing Operations | 🟢 Easy | Python |
+| 2053 | Kth Distinct String in an Array | 🟢 Easy | Python |
 | 2073 | Time Needed to Buy Tickets | 🟢 Easy | Python |
 | 2095 | Delete the Middle Node of a Linked List | 🟡 Medium | Python |
 | 2149 | Rearrange Array Elements by Sign | 🟡 Medium | Python |
@@ -233,7 +234,7 @@
 
 > 💡 **"Every problem solved is a new pattern learned."**
 
-*Auto-generated on 28 Dec 2026 17:07 UTC*
+*Auto-generated on 30 Dec 2026 15:59 UTC*
 
 [![Back to Profile](https://img.shields.io/badge/←%20Back%20to%20Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hari-preetham-B)
 
