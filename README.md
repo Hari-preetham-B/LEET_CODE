@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=LeetCode%20Solutions&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=36&desc=186%20Problems%20Solved%20%7C%20Python%20%C2%B7%20Java%20%C2%B7%20C%20%C2%B7%20JavaScript&descAlignY=58&descSize=16"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=LeetCode%20Solutions&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=36&desc=187%20Problems%20Solved%20%7C%20Python%20%C2%B7%20Java%20%C2%B7%20C%20%C2%B7%20JavaScript&descAlignY=58&descSize=16"/>
 
 [![Profile](https://img.shields.io/badge/LeetCode-hari__preetham-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/hari_preetham/)
-[![Problems Solved](https://img.shields.io/badge/Solved-186-success?style=for-the-badge&logo=checkmarx&logoColor=white)](https://github.com/Hari-preetham-B/LEET_CODE)
+[![Problems Solved](https://img.shields.io/badge/Solved-187-success?style=for-the-badge&logo=checkmarx&logoColor=white)](https://github.com/Hari-preetham-B/LEET_CODE)
 [![Languages](https://img.shields.io/badge/Languages-4-blue?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Hari-preetham-B/LEET_CODE)
-[![Last Updated](https://img.shields.io/badge/Updated-31%20Dec%202026%2013%3A52%20UTC-informational?style=for-the-badge)](https://github.com/Hari-preetham-B/LEET_CODE)
+[![Last Updated](https://img.shields.io/badge/Updated-02%20Jan%202027%2007%3A10%20UTC-informational?style=for-the-badge)](https://github.com/Hari-preetham-B/LEET_CODE)
 
 </div>
 
@@ -17,10 +17,10 @@
 
 | Difficulty | Count | Badge |
 |---|---|---|
-| 🟢 Easy | 97 | ![Easy](https://img.shields.io/badge/Easy-97-00b8a3?style=flat-square) |
+| 🟢 Easy | 98 | ![Easy](https://img.shields.io/badge/Easy-98-00b8a3?style=flat-square) |
 | 🟡 Medium | 75 | ![Medium](https://img.shields.io/badge/Medium-75-ffc01e?style=flat-square) |
 | 🔴 Hard | 14 | ![Hard](https://img.shields.io/badge/Hard-14-ef4743?style=flat-square) |
-| **Total** | **186** | ![Total](https://img.shields.io/badge/Total-186-blueviolet?style=flat-square) |
+| **Total** | **187** | ![Total](https://img.shields.io/badge/Total-187-blueviolet?style=flat-square) |
 
 </div>
 
@@ -30,9 +30,9 @@
 
 <div align="center">
 
-[![Python](https://img.shields.io/badge/Python-82.3%25-3776AB?style=for-the-badge&logo=python&logoColor=white)](./Python)
-[![C](https://img.shields.io/badge/C-15.1%25-A8B9CC?style=for-the-badge&logo=c&logoColor=white)](./C)
-[![Java](https://img.shields.io/badge/Java-2.2%25-007396?style=for-the-badge&logo=oracle&logoColor=white)](./Java)
+[![Python](https://img.shields.io/badge/Python-82.4%25-3776AB?style=for-the-badge&logo=python&logoColor=white)](./Python)
+[![C](https://img.shields.io/badge/C-15.0%25-A8B9CC?style=for-the-badge&logo=c&logoColor=white)](./C)
+[![Java](https://img.shields.io/badge/Java-2.1%25-007396?style=for-the-badge&logo=oracle&logoColor=white)](./Java)
 [![JavaScript](https://img.shields.io/badge/JavaScript-0.5%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](./JavaScript)
 
 </div>
@@ -199,6 +199,7 @@
 | 1768 | Merge Strings Alternately | 🟢 Easy | Python |
 | 1769 | Minimum Number of Operations to Move All Balls to Each Box | 🟡 Medium | Python |
 | 1791 | Find Center of Star Graph | 🟢 Easy | Python |
+| 1796 | Second Largest Digit in a String | 🟢 Easy | Python |
 | 1876 | Substrings of Size Three with Distinct Characters | 🟢 Easy | Python |
 | 1886 | Determine Whether Matrix Can Be Obtained By Rotation | 🟢 Easy | Python |
 | 1929 | Concatenation of Array | 🟢 Easy | Python |
@@ -236,7 +237,7 @@
 
 > 💡 **"Every problem solved is a new pattern learned."**
 
-*Auto-generated on 31 Dec 2026 13:52 UTC*
+*Auto-generated on 02 Jan 2027 07:10 UTC*
 
 [![Back to Profile](https://img.shields.io/badge/←%20Back%20to%20Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hari-preetham-B)
 
